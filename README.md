@@ -1,6 +1,6 @@
 # Vivek Yadav
 
-**Aspiring AI/ML Engineer | Python · Applied Machine Learning · Computer Vision**
+**Aspiring AI/ML Engineer | Python · Applied Machine Learning · Computer Vision
 
 I build practical software projects that explore machine learning, computer vision, and intelligent automation. I focus on clear problem definitions, working implementations, and documenting what is complete versus still in progress.
 
