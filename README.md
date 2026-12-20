@@ -186,7 +186,7 @@ My professional experience includes integrating operational data with Claude-bas
 **Suvitt Service Solutions LLP**
 
 📍 Gurugram, India  
-📅 December 2025 – June 2026
+📅 December 2025 – dec 2026
 
 - Integrated Freshdesk operational data with a Claude-based AI interface using Model Context Protocol (MCP).
 - Enabled natural-language querying of employee-level and client-level operational insights.
