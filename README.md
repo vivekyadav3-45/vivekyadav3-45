@@ -275,7 +275,7 @@ An industrial traceability platform designed to ingest production events from Io
 
 A local webcam application that estimates prolonged eye closure using facial landmarks and triggers configurable voice alerts.
 
-**Key features:**
+**Key features:
 
 - Real-time webcam processing
 - Facial landmark detection
