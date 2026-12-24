@@ -351,9 +351,10 @@ The project explores data analysis and machine-learning foundations.
 
 ---
 
-<!-- GITHUB STATISTICS -->
 
-## 📈 GitHub Analytics
+<!-- GITHUB ANALYTICS -->
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -369,9 +370,9 @@ The project explores data analysis and machine-learning foundations.
 
 ---
 
-<!-- CONTRIBUTION GRAPH -->
+<!-- CONTRIBUTION ACTIVITY -->
 
-## 📊 Contribution Activity
+## ⚡ Contribution Activity
 
 <div align="center">
 
@@ -383,14 +384,14 @@ The project explores data analysis and machine-learning foundations.
 
 <!-- CONTRIBUTION SNAKE -->
 
-## 🐍 Contribution Snake
+## 🐍 My Coding Journey
 
 <div align="center">
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vivekyadav3-45/vivekyadav3-45/output/github-contribution-grid-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vivekyadav3-45/vivekyadav3-45/output/github-contribution-grid-snake.svg"/>
-<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/vivekyadav3-45/vivekyadav3-45/output/github-contribution-grid-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vivekyadav3-45/vivekyadav3-45/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vivekyadav3-45/vivekyadav3-45/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/vivekyadav3-45/vivekyadav3-45/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
@@ -401,23 +402,28 @@ The project explores data analysis and machine-learning foundations.
 
 ## 🎓 Education
 
-**Bachelor of Technology — B.Tech**
+<div align="center">
 
-Shri Ramswaroop Memorial College
+### Bachelor of Technology (B.Tech)
 
-Graduated: 2024
+**Shri Ramswaroop Memorial College**
+
+Electrical Engineering Background | Graduated 2024
+
+</div>
 
 ---
 
 <!-- CERTIFICATIONS -->
 
-## 🏆 Certifications
+## 🏆 Certifications & Technical Learning
 
 <div align="center">
 
 ![HackerRank](https://img.shields.io/badge/HackerRank-Python-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)
 ![HackerRank](https://img.shields.io/badge/HackerRank-SQL-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)
 ![HackerRank](https://img.shields.io/badge/HackerRank-Problem_Solving_Intermediate-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)
+
 ![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
@@ -425,36 +431,122 @@ Graduated: 2024
 
 ---
 
-<!-- LEARNING ROADMAP -->
+<!-- CURRENT ENGINEERING FOCUS -->
 
-## 🌱 Currently Learning
+## 🧠 Engineering Focus
 
-- Advanced Machine Learning and Model Evaluation
-- Deep Learning with PyTorch and TensorFlow
-- Vision-Language-Action Systems
-- LLM Application Development
-- AI Workflow Automation with n8n
-- Advanced Computer Vision
-- Physical AI and Robotics
-- Reliable End-to-End AI Systems
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Artificial Intelligence
+
+- Machine Learning
+- Deep Learning
+- Generative AI
+- Large Language Models
+- AI Agents
+- Retrieval-Augmented Generation
+- Model Context Protocol
+
+</td>
+<td width="50%" valign="top">
+
+### 🦾 Physical AI & Robotics
+
+- Computer Vision
+- Vision-Language-Action Models
+- Robotic Manipulation
+- Motion Planning
+- Robot Simulation
+- Industrial AI
+- Autonomous Systems
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Software Engineering
+
+- Python Development
+- FastAPI & REST APIs
+- Database Engineering
+- Backend Architecture
+- Automated Testing
+- Data Pipelines
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Data & Intelligence
+
+- SQL & PostgreSQL
+- Power BI & DAX
+- Data Engineering
+- Predictive Analytics
+- Business Intelligence
+- Data Modeling
+
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- CAREER OBJECTIVE -->
+<!-- PROJECT HIGHLIGHTS -->
 
-## 🎯 Career Objective
+## 🚀 What I'm Building
 
-My goal is to develop intelligent, reliable and scalable AI systems that solve meaningful real-world problems.
+<div align="center">
 
-I am particularly interested in opportunities involving:
+| Project | Engineering Focus | Status |
+|:---|:---|:---|
+| [SimVLA](https://github.com/vivekyadav3-45/SimVLA-Physical-AI) | Physical AI & Robotic Manipulation | Active Development |
+| SmartTrace | Industrial Traceability & IoT | In Development |
+| WORKPULSE AI | Intelligent Business Automation | In Development |
+| SleepGuard AI | Computer Vision | Project |
+| AI Analytics Assistant | AI & Data Intelligence | Project |
 
-- AI Engineering
-- Machine Learning Engineering
-- Generative AI and LLM Applications
-- Computer Vision
-- Physical AI and Robotics
-- Python Backend Development
-- Intelligent Automation
+</div>
+
+---
+
+<!-- LEARNING ROADMAP -->
+
+## 🌱 Currently Exploring
+
+- Advanced Machine Learning and Model Evaluation
+- PyTorch and Deep Learning Architectures
+- LLM Agents and Multi-Agent Systems
+- RAG and Vector Databases
+- MCP-based AI Integrations
+- Vision-Language-Action Systems
+- Robotics and Physical AI
+- Industrial AI Applications
+- Scalable Backend Systems
+
+---
+
+<!-- ENGINEERING PHILOSOPHY -->
+
+## 💡 Engineering Philosophy
+
+<div align="center">
+
+### "Don't just build AI that generates answers. Build AI that solves problems."
+
+<br/>
+
+| Principle | My Approach |
+|:---:|:---|
+| 🔬 Research | Understand the problem before choosing technology |
+| 🛠️ Engineering | Build practical and maintainable systems |
+| 🧪 Testing | Validate functionality and reliability |
+| 🌍 Impact | Focus on real-world applications |
+| 📈 Growth | Learn, experiment and continuously improve |
+
+</div>
 
 ---
 
@@ -464,32 +556,37 @@ I am particularly interested in opportunities involving:
 
 <div align="center">
 
-**Open to AI/ML opportunities, technical collaborations and innovative projects.**
+### Interested in AI, Robotics or Building Something New?
+
+I'm open to collaborating on AI engineering, machine learning, computer vision, Physical AI and intelligent automation projects.
 
 <br/>
 
 <a href="https://www.linkedin.com/in/vivek-yadav-907897241/">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="https://github.com/vivekyadav3-45">
-<img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="mailto:yaadavivek.18@gmail.com">
-<img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Learn.+Build.+Innovate.+Repeat.;Building+Intelligent+Systems;Turning+Ideas+Into+Working+Solutions"/>
+---
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems;Engineering+the+Future+with+AI;From+Simulation+to+Real+World;Learn.+Build.+Innovate.+Repeat."/>
 
 <br/>
 
-**Thanks for visiting my profile!**
+### Thanks for visiting my GitHub profile!
 
-⭐ Explore my repositories and connect with me.
+**⭐ Explore my repositories. Follow my engineering journey.**
+
+<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0047AB,100:00D9FF&height=130&section=footer"/>
 
 </div>
+
