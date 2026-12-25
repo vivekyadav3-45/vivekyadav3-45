@@ -205,7 +205,7 @@ My professional experience includes integrating operational data with Claude-bas
 
 ---
 
-<!-- FEATURED PROJECTS -->
+<!-- FEATURED PROJECTS ->
 
 ## 🚀 Featured Projects
 
