@@ -32,7 +32,7 @@
 </div>
 
 
-<!-- ABOUT ME -->
+<!-- ABOUT ME 
 
 ## 👨‍💻 About Me
 
